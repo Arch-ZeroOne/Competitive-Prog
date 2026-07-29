@@ -46,7 +46,7 @@ Java is like a **trusty Swiss Army knife**:
 
 Think of yourself as a **detective**, not just a coder:
 
-1. **Read carefully** — many problems trick you in the problem statement
+1. **CanteenLine carefully** — many problems trick you in the problem statement
 2. **Don't panic** — every problem has a logical solution
 3. **Start simple** — brute force first, optimize later
 4. **Test your code mentally** before submitting
@@ -82,8 +82,8 @@ import java.util.*;
 BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
 StringTokenizer st = new StringTokenizer(br.readLine());
 
-int n = Integer.parseInt(st.nextToken());  // Read an integer
-long x = Long.parseLong(st.nextToken());   // Read a long
+int n = Integer.parseInt(st.nextToken());  // CanteenLine an integer
+long x = Long.parseLong(st.nextToken());   // CanteenLine a long
 ```
 
 ### 🖨️ Fast Output with `PrintWriter`
@@ -126,12 +126,12 @@ public class Main {
     static PrintWriter pw = new PrintWriter(new BufferedWriter(new OutputStreamWriter(System.out)));
     static StringTokenizer st;
 
-    // Read a full line
+    // CanteenLine a full line
     static String nextLine() throws IOException {
         return br.readLine();
     }
 
-    // Read next token (word/number) from current line
+    // CanteenLine next token (word/number) from current line
     static String next() throws IOException {
         while (st == null || !st.hasMoreTokens()) {
             st = new StringTokenizer(br.readLine());
@@ -139,17 +139,17 @@ public class Main {
         return st.nextToken();
     }
 
-    // Read next integer
+    // CanteenLine next integer
     static int nextInt() throws IOException {
         return Integer.parseInt(next());
     }
 
-    // Read next long (for big numbers!)
+    // CanteenLine next long (for big numbers!)
     static long nextLong() throws IOException {
         return Long.parseLong(next());
     }
 
-    // Read next double
+    // CanteenLine next double
     static double nextDouble() throws IOException {
         return Double.parseDouble(next());
     }
@@ -522,7 +522,7 @@ static void solve() throws IOException {
 ```
 
 **Step-by-step:**
-1. Read the array
+1. CanteenLine the array
 2. Loop through each element
 3. If element equals X, mark found and break
 4. Print result
@@ -948,7 +948,7 @@ long result = (long) a * b; // Cast before multiplying!
 | Count frequencies | `HashMap<Integer, Integer>` or `int[]` |
 | Need unique elements | `HashSet<Integer>` |
 | Need elements in sorted order | `TreeSet<Integer>` |
-| Queue (first-in, first-out) | `ArrayDeque<>` |
+| CanteenLine (first-in, first-out) | `ArrayDeque<>` |
 | Stack (last-in, first-out) | `ArrayDeque<>` (use push/pop) |
 | Priority (min/max heap) | `PriorityQueue<>` |
 
@@ -996,7 +996,7 @@ static void solve() throws IOException {
 }
 ```
 
-**Explanation:** Read each number, keep a running total. Use `long` in case the sum is large!
+**Explanation:** CanteenLine each number, keep a running total. Use `long` in case the sum is large!
 
 ---
 
@@ -1149,10 +1149,10 @@ static void solve() throws IOException {
 
 ### 📖 Reading Problems Efficiently
 
-1. **Read the title** — gives a hint about the topic
-2. **Read constraints first** — N ≤ 10⁵? 10⁹? This tells you what algorithm to use
-3. **Read input/output format carefully** — understand exactly what's given and what's needed
-4. **Read examples** — manually trace through them to understand the problem
+1. **CanteenLine the title** — gives a hint about the topic
+2. **CanteenLine constraints first** — N ≤ 10⁵? 10⁹? This tells you what algorithm to use
+3. **CanteenLine input/output format carefully** — understand exactly what's given and what's needed
+4. **CanteenLine examples** — manually trace through them to understand the problem
 5. **Re-read if confused** — don't code until you understand the problem completely!
 
 ### 📊 Constraints → Algorithm Guide
@@ -1178,7 +1178,7 @@ static void solve() throws IOException {
 
 | Phase | Time |
 |-------|------|
-| Read all problems | 10-15 min |
+| CanteenLine all problems | 10-15 min |
 | Solve easy problems | 30-60 min |
 | Attempt medium problems | 60-90 min |
 | Review/debug | Last 20 min |
@@ -1267,7 +1267,7 @@ static void solve() throws IOException {
 Before the contest, make sure you can:
 
 - [ ] Set up the Java template with fast I/O
-- [ ] Read integers, longs, and strings correctly
+- [ ] CanteenLine integers, longs, and strings correctly
 - [ ] Sort arrays and ArrayLists
 - [ ] Use HashMap for frequency counting
 - [ ] Implement prefix sums
@@ -1287,7 +1287,7 @@ You've got this! Remember:
 Tomorrow, when you sit down for the contest:
 
 1. Take a deep breath 🧘
-2. Read every problem before starting 📖
+2. CanteenLine every problem before starting 📖
 3. Start with the easiest 🟢
 4. Write clean, simple code first ✍️
 5. Test with the given examples ✅

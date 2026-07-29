@@ -1,0 +1,6 @@
+TYPE Hello
+TYPE World
+UNDO
+TYPE Java
+TYPE Stack
+UNDO
